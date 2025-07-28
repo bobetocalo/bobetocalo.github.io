@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Head Pose Estimation on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/head-pose-estimation/</link>
+    <description>Recent content in Head Pose Estimation on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/head-pose-estimation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-task head pose estimation in-the-wild</title>
+      <link>https://bobetocalo.github.io/publications/pami20/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/pami20/</guid>
+      <description>We show that the combination of head pose estimation and landmark-based face alignment significantly improve the performance of the former task.</description>
+    </item>
+  </channel>
+</rss>

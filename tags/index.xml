@@ -1,16 +1,131 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Tags | ROBERTO VALLE</title>
+    <title>Tags on Roberto Valle</title>
     <link>https://bobetocalo.github.io/tags/</link>
-      <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
-    <description>Tags</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
-    <image>
-      <url>https://bobetocalo.github.io/images/icon_hu2ceb5a202b4bf68ce775a929fa5c5b5f_34380_512x512_fill_lanczos_center_3.png</url>
-      <title>Tags</title>
-      <link>https://bobetocalo.github.io/tags/</link>
-    </image>
-    
+    <description>Recent content in Tags on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Face Alignment</title>
+      <link>https://bobetocalo.github.io/tags/face-alignment/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/face-alignment/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Head Pose Estimation</title>
+      <link>https://bobetocalo.github.io/tags/head-pose-estimation/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/head-pose-estimation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-Task Learning</title>
+      <link>https://bobetocalo.github.io/tags/multi-task-learning/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/multi-task-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oclussions Detection</title>
+      <link>https://bobetocalo.github.io/tags/oclussions-detection/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/oclussions-detection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cascaded Shape Regression</title>
+      <link>https://bobetocalo.github.io/tags/cascaded-shape-regression/</link>
+      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/cascaded-shape-regression/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Facial Landmark Detection</title>
+      <link>https://bobetocalo.github.io/tags/facial-landmark-detection/</link>
+      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/facial-landmark-detection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Heatmap Regression</title>
+      <link>https://bobetocalo.github.io/tags/heatmap-regression/</link>
+      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/heatmap-regression/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Image Matching</title>
+      <link>https://bobetocalo.github.io/tags/image-matching/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/image-matching/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Keras</title>
+      <link>https://bobetocalo.github.io/tags/keras/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/keras/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Numpy</title>
+      <link>https://bobetocalo.github.io/tags/numpy/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/numpy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OpenCV</title>
+      <link>https://bobetocalo.github.io/tags/opencv/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/opencv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Planar Object Localization</title>
+      <link>https://bobetocalo.github.io/tags/planar-object-localization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/planar-object-localization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PyRobot</title>
+      <link>https://bobetocalo.github.io/tags/pyrobot/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/pyrobot/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>https://bobetocalo.github.io/tags/python/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Repetitive Patterns</title>
+      <link>https://bobetocalo.github.io/tags/repetitive-patterns/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/repetitive-patterns/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Scikit-Learn</title>
+      <link>https://bobetocalo.github.io/tags/scikit-learn/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/scikit-learn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tensorflow</title>
+      <link>https://bobetocalo.github.io/tags/tensorflow/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/tensorflow/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

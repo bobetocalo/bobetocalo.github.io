@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Scikit-Learn on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/scikit-learn/</link>
+    <description>Recent content in Scikit-Learn on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <atom:link href="https://bobetocalo.github.io/tags/scikit-learn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aprendizaje Automático I (2022-2024)</title>
+      <link>https://bobetocalo.github.io/teaching/past_courses/aprendizaje_automatico/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/past_courses/aprendizaje_automatico/</guid>
+      <description>The Machine Learning I course is a mandatory subject in the Bachelor&amp;rsquo;s Degree in Data Science and Artificial Intelligence at UPM. It is taught in Spanish during the first semester of the third year, with a total of 6 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Fundamentos de Análisis de Imágenes (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/analisis_imagenes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/analisis_imagenes/</guid>
+      <description>The Fundamentals of Image Analysis course is a mandatory subject in the Bachelor&amp;rsquo;s Degree in Data Science and Artificial Intelligence at UPM. It is taught in Spanish during the first semester of the third year, with a total of 3 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Reconocimiento de Formas (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/rec_formas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/rec_formas/</guid>
+      <description>The Pattern Recognition course is an elective subject in the Bachelor&amp;rsquo;s Degree in Computer Engineering at UPM. It is taught in Spanish during the first semester of the fourth year, with a total of 3 ECTS credits.</description>
+    </item>
+  </channel>
+</rss>

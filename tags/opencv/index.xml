@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>OpenCV on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/opencv/</link>
+    <description>Recent content in OpenCV on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <atom:link href="https://bobetocalo.github.io/tags/opencv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deep Learning (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/deep_learning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/deep_learning/</guid>
+      <description>The Deep Learning course is a mandatory subject in the Master’s Degree in Data Science and an elective subject in the Master’s Degree in Digital Innovation (EIT Digital) at UPM. It is taught in English during the second semester, with a total of 3 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Fundamentos de Análisis de Imágenes (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/analisis_imagenes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/analisis_imagenes/</guid>
+      <description>The Fundamentals of Image Analysis course is a mandatory subject in the Bachelor&amp;rsquo;s Degree in Data Science and Artificial Intelligence at UPM. It is taught in Spanish during the first semester of the third year, with a total of 3 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Reconocimiento de Formas (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/rec_formas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/rec_formas/</guid>
+      <description>The Pattern Recognition course is an elective subject in the Bachelor&amp;rsquo;s Degree in Computer Engineering at UPM. It is taught in Spanish during the first semester of the fourth year, with a total of 3 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Robótica y Percepción Computacional (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/robotica/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/robotica/</guid>
+      <description>The Robotics and Computational Perception course is an elective subject in the Bachelor&amp;rsquo;s Degree in Computer Engineering at UPM. It is taught in Spanish during the second semester of the fourth year, with a total of 3 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Seminarios (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/seminario/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/seminario/</guid>
+      <description>Compulsory seminar for students that have not enrolled in any Cognitive Robotics and Perception subject module courses. in the Master’s Degree in Artificial Intelligence at UPM. It is taught in Spanish during the second semester, with a total of 10 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Visión por Computador (2022-2026)</title>
+      <link>https://bobetocalo.github.io/teaching/current_courses/vision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/teaching/current_courses/vision/</guid>
+      <description>The Computer Vision course is an elective subject in the Master’s Degree in Artificial Intelligence at UPM. It is taught in Spanish during the first semester, with a total of 5 ECTS credits.</description>
+    </item>
+  </channel>
+</rss>
