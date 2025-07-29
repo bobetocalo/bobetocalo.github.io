@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Head-Pose on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/head-pose/</link>
+    <description>Recent content in Head-Pose on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/head-pose/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-task head pose estimation in-the-wild</title>
+      <link>https://bobetocalo.github.io/publications/pami20/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/pami20/</guid>
+      <description>We show that the combination of head pose estimation and landmark-based face alignment significantly improve the performance of the former task.</description>
+    </item>
+    <item>
+      <title>Benchmarking Head Pose Estimation In-the-Wild</title>
+      <link>https://bobetocalo.github.io/publications/ciarp17/</link>
+      <pubDate>Sat, 25 Feb 2017 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/ciarp17/</guid>
+      <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
+    </item>
+    <item>
+      <title>Head-Pose Estimation In-the-Wild Using a Random Forest</title>
+      <link>https://bobetocalo.github.io/publications/amdo16/</link>
+      <pubDate>Sun, 24 Jul 2016 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/amdo16/</guid>
+      <description>In this paper we present a real-time algorithm that estimates the head-pose from unrestricted 2D gray-scale images.</description>
+    </item>
+  </channel>
+</rss>

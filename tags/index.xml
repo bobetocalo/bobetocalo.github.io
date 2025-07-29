@@ -9,52 +9,59 @@
     <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Face Alignment</title>
-      <link>https://bobetocalo.github.io/tags/face-alignment/</link>
+      <title>Alignment</title>
+      <link>https://bobetocalo.github.io/tags/alignment/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/face-alignment/</guid>
+      <guid>https://bobetocalo.github.io/tags/alignment/</guid>
       <description></description>
     </item>
     <item>
-      <title>Head Pose Estimation</title>
-      <link>https://bobetocalo.github.io/tags/head-pose-estimation/</link>
+      <title>CNNs</title>
+      <link>https://bobetocalo.github.io/tags/cnns/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/head-pose-estimation/</guid>
+      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
       <description></description>
     </item>
     <item>
-      <title>Multi-Task Learning</title>
-      <link>https://bobetocalo.github.io/tags/multi-task-learning/</link>
+      <title>Head-Pose</title>
+      <link>https://bobetocalo.github.io/tags/head-pose/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/multi-task-learning/</guid>
+      <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
       <description></description>
     </item>
     <item>
-      <title>Oclussions Detection</title>
-      <link>https://bobetocalo.github.io/tags/oclussions-detection/</link>
+      <title>Multi-Task</title>
+      <link>https://bobetocalo.github.io/tags/multi-task/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/oclussions-detection/</guid>
+      <guid>https://bobetocalo.github.io/tags/multi-task/</guid>
       <description></description>
     </item>
     <item>
-      <title>Cascaded Shape Regression</title>
-      <link>https://bobetocalo.github.io/tags/cascaded-shape-regression/</link>
+      <title>Heatmaps</title>
+      <link>https://bobetocalo.github.io/tags/heatmaps/</link>
       <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/cascaded-shape-regression/</guid>
+      <guid>https://bobetocalo.github.io/tags/heatmaps/</guid>
       <description></description>
     </item>
     <item>
-      <title>Facial Landmark Detection</title>
-      <link>https://bobetocalo.github.io/tags/facial-landmark-detection/</link>
-      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/facial-landmark-detection/</guid>
+      <title>Coarse-to-Fine</title>
+      <link>https://bobetocalo.github.io/tags/coarse-to-fine/</link>
+      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/coarse-to-fine/</guid>
       <description></description>
     </item>
     <item>
-      <title>Heatmap Regression</title>
-      <link>https://bobetocalo.github.io/tags/heatmap-regression/</link>
-      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/heatmap-regression/</guid>
+      <title>ERTs</title>
+      <link>https://bobetocalo.github.io/tags/erts/</link>
+      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/erts/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Real-Time</title>
+      <link>https://bobetocalo.github.io/tags/real-time/</link>
+      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/real-time/</guid>
       <description></description>
     </item>
     <item>
@@ -69,13 +76,6 @@
       <link>https://bobetocalo.github.io/tags/buildings/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/buildings/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>CNNs</title>
-      <link>https://bobetocalo.github.io/tags/cnns/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
       <description></description>
     </item>
     <item>

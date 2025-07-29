@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Alignment on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/alignment/</link>
+    <description>Recent content in Alignment on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/alignment/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-task head pose estimation in-the-wild</title>
+      <link>https://bobetocalo.github.io/publications/pami20/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/pami20/</guid>
+      <description>We show that the combination of head pose estimation and landmark-based face alignment significantly improve the performance of the former task.</description>
+    </item>
+    <item>
+      <title>Cascade of encoder-decoder CNNs with learned coordinates regressor for robust facial landmarks detection</title>
+      <link>https://bobetocalo.github.io/publications/prl19/</link>
+      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/prl19/</guid>
+      <description>In this paper we investigate the use of a cascade of Neural Net regressors to increase the accuracy of the estimated facial landmarks.</description>
+    </item>
+    <item>
+      <title>Face Alignment using a 3D Deeply-initialized Ensemble of Regression Trees</title>
+      <link>https://bobetocalo.github.io/publications/cviu19/</link>
+      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/cviu19/</guid>
+      <description>In this paper we present a robust and efficient face alignment algorithm based on a coarse-to-fine cascade of ensembles of regression trees.</description>
+    </item>
+    <item>
+      <title>Facial Landmarks Detection using a Cascade of Recombinator Networks</title>
+      <link>https://bobetocalo.github.io/publications/ciarp18/</link>
+      <pubDate>Thu, 04 Oct 2018 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/ciarp18/</guid>
+      <description>In this paper we investigate the use of a cascade of CNN regressors to make the set of estimated landmarks lie closer to a valid face shape.</description>
+    </item>
+    <item>
+      <title>A Deeply-initialized Coarse-to-fine Ensemble of Regression Trees for Face Alignment</title>
+      <link>https://bobetocalo.github.io/publications/eccv18/</link>
+      <pubDate>Sat, 25 Aug 2018 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/eccv18/</guid>
+      <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
+    </item>
+  </channel>
+</rss>
