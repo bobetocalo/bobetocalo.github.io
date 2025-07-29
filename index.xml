@@ -16,6 +16,13 @@
       <description>The mailing and office addresses of Professor Roberto Valle at the Department of Artificial Intelligence.</description>
     </item>
     <item>
+      <title>On the representation and methodology for wide and short range head pose estimation</title>
+      <link>https://bobetocalo.github.io/publications/pr24/</link>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/pr24/</guid>
+      <description>In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.</description>
+    </item>
+    <item>
       <title>Multi-task head pose estimation in-the-wild</title>
       <link>https://bobetocalo.github.io/publications/pami20/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>On the representation and methodology for wide and short range head pose estimation | Roberto Valle</title>
+<meta name="keywords" content="Head-pose, Wide-range, Loss, CNNs">
+<meta name="description" content="In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.">
+<meta name="author" content="Alejandro Cobo,&thinsp;Roberto Valle,&thinsp;José Miguel Buenaposada,&thinsp;Luis Baumela">
+<link rel="canonical" href="https://bobetocalo.github.io/publications/pr24/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.977eaf2e691fe9d6783238f3ea60f3c0affcf333092baaee887438624edc50f3.css" integrity="sha256-l36vLmkf6dZ4Mjjz6mDzwK/88zMJK6ruiHQ4Yk7cUPM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://bobetocalo.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://bobetocalo.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://bobetocalo.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://bobetocalo.github.io/apple-touch-icon.png">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://bobetocalo.github.io/publications/pr24/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><meta property="og:url" content="https://bobetocalo.github.io/publications/pr24/">
+  <meta property="og:site_name" content="Roberto Valle">
+  <meta property="og:title" content="On the representation and methodology for wide and short range head pose estimation">
+  <meta property="og:description" content="In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="publications">
+    <meta property="article:published_time" content="2024-01-04T00:00:00+00:00">
+    <meta property="article:modified_time" content="2024-01-04T00:00:00+00:00">
+    <meta property="article:tag" content="Head-Pose">
+    <meta property="article:tag" content="Wide-Range">
+    <meta property="article:tag" content="Loss">
+    <meta property="article:tag" content="CNNs">
+    <meta property="og:image" content="https://bobetocalo.github.io/publications/pr24/img/pr24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bobetocalo.github.io/publications/pr24/img/pr24.png">
+<meta name="twitter:title" content="On the representation and methodology for wide and short range head pose estimation">
+<meta name="twitter:description" content="In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Publications",
+      "item": "https://bobetocalo.github.io/publications/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "On the representation and methodology for wide and short range head pose estimation",
+      "item": "https://bobetocalo.github.io/publications/pr24/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "On the representation and methodology for wide and short range head pose estimation",
+  "name": "On the representation and methodology for wide and short range head pose estimation",
+  "description": "In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.",
+  "keywords": [
+    "Head-pose", "Wide-range", "Loss", "CNNs"
+  ],
+  "articleBody": "Download Paper Code Abstract Head pose estimation (HPE) is a problem of interest in computer vision to improve the performance of face processing tasks in semi-frontal or profile settings. Recent applications require the analysis of faces in the full 360° rotation range. Traditional approaches to solve the semi-frontal and profile cases are not directly amenable for the full rotation case. In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case. We show that the popular Euler angles representation is a good choice for short-range HPE, but not at extreme rotations. However, the Euler angles’ gimbal lock problem prevents them from being used as a valid metric in any setting. We also revisit the current cross-data set evaluation methodology and note that the lack of alignment between the reference systems of the training and test data sets negatively biases the results of all articles in the literature. We introduce a procedure to quantify this misalignment and a new methodology for cross-data set HPE that establishes new, more accurate, SOTA for the 300W-LP/Biwi benchmark. We also propose a generalization of the geodesic angular distance metric that enables the construction of a loss that controls the contribution of each training sample to the optimization of the model. Finally, we introduce a wide range HPE benchmark based on the CMU Panoptic data set.\nFigure 7: Comparison of Geodesic and Opal losses, and the influence functions (gradients) obtained by both Citation Alejandro Cobo and Roberto Valle and José Miguel Buenaposada and Luis Baumela. On the representation and methodology for wide and short range head pose estimation. Pattern Recognit. 149: 110263 (2024)\n@article{Cobo24, author = {Alejandro Cobo and Roberto Valle and Jos{\\'{e}} Miguel Buenaposada and Luis Baumela}, title = {On the representation and methodology for wide and short range head pose estimation}, journal = {Pattern Recognit.}, volume = {149}, pages = {110263}, year = {2024}, url = {https://doi.org/10.1016/j.patcog.2024.110263} } ",
+  "wordCount" : "326",
+  "inLanguage": "en",
+  "image":"https://bobetocalo.github.io/publications/pr24/img/pr24.png","datePublished": "2024-01-04T00:00:00Z",
+  "dateModified": "2024-01-04T00:00:00Z",
+  "author":[{
+    "@type": "Person",
+    "name": "Alejandro Cobo"
+  }, {
+    "@type": "Person",
+    "name": "\u003cb\u003eRoberto Valle\u003c/b\u003e"
+  }, {
+    "@type": "Person",
+    "name": "José Miguel Buenaposada"
+  }, {
+    "@type": "Person",
+    "name": "Luis Baumela"
+  }],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://bobetocalo.github.io/publications/pr24/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Roberto Valle",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://bobetocalo.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-141362761-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-141362761-1');
+</script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css" integrity="sha384-wcIxkf4k558AjM3Yz3BBFQUbk/zgIYC2R0QpeeYb+TwlBVMrlgLqwRjRtGZiK7ww" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js" integrity="sha384-hIoBPJpTUs74ddyc4bFZSM1TVlQDA60VBbJS0oA934VSz82sBx1X7kSx2ATBDIyd" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"
+  onload="renderMathInElement(document.body);"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+            {left: "\\begin{equation*}", right: "\\end{equation*}", display: true},
+            {left: "\\begin{align}", right: "\\end{align}", display: true},
+            {left: "\\begin{align*}", right: "\\end{align*}", display: true},
+            {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+            {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+            {left: "\\begin{CD}", right: "\\end{CD}", display: true},
+          ],
+          throwOnError : false
+        });
+    });
+</script>
+ 
+
+
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    }
+
+</script>
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://bobetocalo.github.io/" accesskey="h" title="Roberto Valle">
+                <img src="https://bobetocalo.github.io/icon.png" alt="" aria-label="logo"
+                    height="18"
+                    width="18">Roberto Valle</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://bobetocalo.github.io/publications/" title="Publications">
+                    <span>Publications</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://bobetocalo.github.io/projects/" title="Projects">
+                    <span>Projects</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://bobetocalo.github.io/teaching/" title="Teaching">
+                    <span>Teaching</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://portalcientifico.upm.es/es/ipublic/researcher/308730" title="iPublic">
+                    <span>iPublic</span>&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      On the representation and methodology for wide and short range head pose estimation
+    </h1>
+    <div class="post-meta"><span title='2024-01-04 00:00:00 +0000 UTC'>January 2024</span>&nbsp;&middot;&nbsp;Alejandro Cobo,&thinsp;<b>Roberto Valle</b>,&thinsp;José Miguel Buenaposada,&thinsp;Luis Baumela&nbsp;&middot;&nbsp;<a href="https://doi.org/10.1016/j.patcog.2024.110263" rel="noopener noreferrer" target="_blank">DOI</a>
+
+</div>
+  </header> 
+  <div class="post-content"><h5 id="download">Download</h5>
+<ul>
+<li><a href="/pdf/paper_pr24.pdf">Paper</a></li>
+<li><a href="https://github.com/pcr-upm/opal23_headpose" target="_blank">Code</a></li>
+</ul>
+<hr>
+<h5 id="abstract">Abstract</h5>
+<p>Head pose estimation (HPE) is a problem of interest in computer vision to improve the performance of face processing tasks in semi-frontal or profile settings. Recent applications require the analysis of faces in the full 360° rotation range. Traditional approaches to solve the semi-frontal and profile cases are not directly amenable for the full rotation case. In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case. We show that the popular Euler angles representation is a good choice for short-range HPE, but not at extreme rotations. However, the Euler angles&rsquo; gimbal lock problem prevents them from being used as a valid metric in any setting. We also revisit the current cross-data set evaluation methodology and note that the lack of alignment between the reference systems of the training and test data sets negatively biases the results of all articles in the literature.  We introduce a procedure to quantify this misalignment and a new methodology for cross-data set HPE that establishes new, more accurate, SOTA for the 300W-LP/Biwi benchmark. We also propose a generalization of the geodesic angular distance metric that enables the construction of a loss that controls the contribution of each training sample to the optimization of the model. Finally, we introduce a wide range HPE benchmark based on the CMU Panoptic data set.</p>
+<hr>
+<h5 id="figure-7-comparison-of-geodesic-and-opal-losses-and-the-influence-functions-gradients-obtained-by-both">Figure 7: Comparison of Geodesic and Opal losses, and the influence functions (gradients) obtained by both</h5>
+<p><img loading="lazy" src="/img/pr24.png"></p>
+<hr>
+<h5 id="citation">Citation</h5>
+<p>Alejandro Cobo and Roberto Valle and José Miguel Buenaposada and Luis Baumela. <strong>On the representation and methodology for wide and short range head pose estimation</strong>. <em>Pattern Recognit.</em> 149: 110263 (2024)</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-BibTeX" data-lang="BibTeX"><span style="display:flex;"><span><span style="color:#1f2328">@article</span><span style="color:#1f2328">{</span><span style="color:#900;font-weight:bold">Cobo24</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">author</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{Alejandro Cobo and Roberto Valle and Jos{\&#39;{e}} Miguel Buenaposada and Luis Baumela}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">title</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{On the representation and methodology for wide and short range head pose estimation}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">journal</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{Pattern Recognit.}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">volume</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{149}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">pages</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{110263}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">year</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{2024}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">url</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{https://doi.org/10.1016/j.patcog.2024.110263}</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">}</span>
+</span></span></code></pre></div>
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://bobetocalo.github.io/tags/head-pose/">Head-Pose</a></li>
+      <li><a href="https://bobetocalo.github.io/tags/wide-range/">Wide-Range</a></li>
+      <li><a href="https://bobetocalo.github.io/tags/loss/">Loss</a></li>
+      <li><a href="https://bobetocalo.github.io/tags/cnns/">CNNs</a></li>
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+    <span>&copy; 2025 Roberto Valle</span> ·     
+    <span>
+    Powered by 
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">hugo</a>, <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">papermod</a>, &amp;
+        <a href="https://github.com/pmichaillat/hugo-website/" rel="noopener" target="_blank">hugo-website</a>.
+    </span>
+</footer>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+</html>

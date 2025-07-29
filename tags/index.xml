@@ -6,27 +6,41 @@
     <description>Recent content in Tags on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 04 Jan 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Alignment</title>
-      <link>https://bobetocalo.github.io/tags/alignment/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/alignment/</guid>
-      <description></description>
-    </item>
     <item>
       <title>CNNs</title>
       <link>https://bobetocalo.github.io/tags/cnns/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/cnns/</guid>
       <description></description>
     </item>
     <item>
       <title>Head-Pose</title>
       <link>https://bobetocalo.github.io/tags/head-pose/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Loss</title>
+      <link>https://bobetocalo.github.io/tags/loss/</link>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/loss/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wide-Range</title>
+      <link>https://bobetocalo.github.io/tags/wide-range/</link>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/wide-range/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Alignment</title>
+      <link>https://bobetocalo.github.io/tags/alignment/</link>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/alignment/</guid>
       <description></description>
     </item>
     <item>

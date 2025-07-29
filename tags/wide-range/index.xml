@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Wide-Range on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/wide-range/</link>
+    <description>Recent content in Wide-Range on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 04 Jan 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/wide-range/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>On the representation and methodology for wide and short range head pose estimation</title>
+      <link>https://bobetocalo.github.io/publications/pr24/</link>
+      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/pr24/</guid>
+      <description>In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.</description>
+    </item>
+  </channel>
+</rss>
