@@ -93,6 +93,12 @@
 </head>
 
 <body class="list" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    }
+
+</script>
 
 <header class="header">
     <nav class="nav">
@@ -102,6 +108,26 @@
                     height="18"
                     width="18">Roberto Valle</a>
             <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
             </div>
         </div>
         <ul id="menu">
@@ -143,17 +169,30 @@
 
 <article class="post-entry"> 
 <figure class="entry-cover">
-        <img loading="lazy" src="https://bobetocalo.github.io/img/graffter.png" alt="The Graffter">
+        <img loading="lazy" src="https://bobetocalo.github.io/img/current.png" alt="Current projects">
 </figure>
   <header class="entry-header">
-    <h2 class="entry-hint-parent">Facade localization
+    <h2 class="entry-hint-parent">Current projects 
     </h2>
   </header>
   <div class="entry-content">
-    <p>Research and develop on algorithms for localization of buildings (with repetitive structures) on video streams.</p>
+    <p>Projects I currently work on</p>
   </div>
-  <footer class="entry-footer">Luis Baumela,&thinsp;José Miguel Buenaposada,&thinsp;<b>Roberto Valle</b>,&thinsp;Miguel Ángel Orellana,&thinsp;Jorge Remirez</footer>
-  <a class="entry-link" aria-label="post link to Facade localization" href="https://bobetocalo.github.io/projects/graffter/"></a>
+  <a class="entry-link" aria-label="post link to Current projects " href="https://bobetocalo.github.io/projects/current_projects/"></a>
+</article>
+
+<article class="post-entry"> 
+<figure class="entry-cover">
+        <img loading="lazy" src="https://bobetocalo.github.io/img/past.png" alt="Past projects">
+</figure>
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Past projects 
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Projects I have worked on in the past</p>
+  </div>
+  <a class="entry-link" aria-label="post link to Past projects " href="https://bobetocalo.github.io/projects/past_projects/"></a>
 </article>
     </main>
     
@@ -193,6 +232,18 @@
             }
         });
     });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
 
 </script>
 </body>

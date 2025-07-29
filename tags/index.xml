@@ -58,10 +58,45 @@
       <description></description>
     </item>
     <item>
-      <title>Image Matching</title>
-      <link>https://bobetocalo.github.io/tags/image-matching/</link>
+      <title>Ball</title>
+      <link>https://bobetocalo.github.io/tags/ball/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/image-matching/</guid>
+      <guid>https://bobetocalo.github.io/tags/ball/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Buildings</title>
+      <link>https://bobetocalo.github.io/tags/buildings/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/buildings/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CNNs</title>
+      <link>https://bobetocalo.github.io/tags/cnns/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Correspondences</title>
+      <link>https://bobetocalo.github.io/tags/correspondences/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/correspondences/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Counting</title>
+      <link>https://bobetocalo.github.io/tags/counting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/counting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Detection</title>
+      <link>https://bobetocalo.github.io/tags/detection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/detection/</guid>
       <description></description>
     </item>
     <item>
@@ -69,6 +104,13 @@
       <link>https://bobetocalo.github.io/tags/keras/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/keras/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Matching</title>
+      <link>https://bobetocalo.github.io/tags/matching/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/matching/</guid>
       <description></description>
     </item>
     <item>
@@ -86,13 +128,6 @@
       <description></description>
     </item>
     <item>
-      <title>Planar Object Localization</title>
-      <link>https://bobetocalo.github.io/tags/planar-object-localization/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/planar-object-localization/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>PyRobot</title>
       <link>https://bobetocalo.github.io/tags/pyrobot/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -107,10 +142,10 @@
       <description></description>
     </item>
     <item>
-      <title>Repetitive Patterns</title>
-      <link>https://bobetocalo.github.io/tags/repetitive-patterns/</link>
+      <title>Recognition</title>
+      <link>https://bobetocalo.github.io/tags/recognition/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/repetitive-patterns/</guid>
+      <guid>https://bobetocalo.github.io/tags/recognition/</guid>
       <description></description>
     </item>
     <item>
@@ -121,10 +156,38 @@
       <description></description>
     </item>
     <item>
+      <title>SVMs</title>
+      <link>https://bobetocalo.github.io/tags/svms/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/svms/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Tensorflow</title>
       <link>https://bobetocalo.github.io/tags/tensorflow/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/tensorflow/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Text</title>
+      <link>https://bobetocalo.github.io/tags/text/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/text/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tracking</title>
+      <link>https://bobetocalo.github.io/tags/tracking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/tracking/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Vehicles</title>
+      <link>https://bobetocalo.github.io/tags/vehicles/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/vehicles/</guid>
       <description></description>
     </item>
   </channel>

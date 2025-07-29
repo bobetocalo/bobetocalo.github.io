@@ -30,11 +30,25 @@
       <description>In this paper we investigate the use of a cascade of Neural Net regressors to increase the accuracy of the estimated facial landmarks.</description>
     </item>
     <item>
+      <title>Aerox: A padel racket with built-in sensors</title>
+      <link>https://bobetocalo.github.io/projects/current_projects/arckpadel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/projects/current_projects/arckpadel/</guid>
+      <description>The development of a computer vision system for detecting and analyzing the padel ball to provide real-time feedback.</description>
+    </item>
+    <item>
       <title>Aprendizaje Automático I (2022-2024)</title>
       <link>https://bobetocalo.github.io/teaching/past_courses/aprendizaje_automatico/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/teaching/past_courses/aprendizaje_automatico/</guid>
       <description>The Machine Learning I course is a mandatory subject in the Bachelor&amp;rsquo;s Degree in Data Science and Artificial Intelligence at UPM. It is taught in Spanish during the first semester of the third year, with a total of 6 ECTS credits.</description>
+    </item>
+    <item>
+      <title>Counting cars in satellite images</title>
+      <link>https://bobetocalo.github.io/projects/past_projects/telefonica/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/projects/past_projects/telefonica/</guid>
+      <description>An AI application to estimate the impact of COVID-19 in Madrid.</description>
     </item>
     <item>
       <title>Deep Learning (2022-2026)</title>
@@ -45,9 +59,9 @@
     </item>
     <item>
       <title>Facade localization</title>
-      <link>https://bobetocalo.github.io/projects/graffter/</link>
+      <link>https://bobetocalo.github.io/projects/past_projects/graffter/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/projects/graffter/</guid>
+      <guid>https://bobetocalo.github.io/projects/past_projects/graffter/</guid>
       <description>Research and develop on algorithms for localization of buildings (with repetitive structures) on video streams.</description>
     </item>
     <item>
@@ -63,6 +77,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/teaching/current_courses/inteligencia_artificial/</guid>
       <description>The Artificial Intelligence course is a mandatory subject in both Bachelor&amp;rsquo;s Degree in Data Science and Artificial Intelligence and Bachelor&amp;rsquo;s Degree in Computer Engineering at UPM. It is taught in Spanish during the first semester of the third year, with a total of 6 ECTS credits.</description>
+    </item>
+    <item>
+      <title>OCR for ID documents</title>
+      <link>https://bobetocalo.github.io/projects/past_projects/ocr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/projects/past_projects/ocr/</guid>
+      <description>Research and develop on algorithms for OCR of the Spanish ID documents.</description>
     </item>
     <item>
       <title>Reconocimiento de Formas (2022-2026)</title>
