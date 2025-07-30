@@ -71,5 +71,12 @@
       <guid>https://bobetocalo.github.io/projects/past_projects/telefonica/</guid>
       <description>An AI application to estimate the impact of COVID-19 in Madrid.</description>
     </item>
+    <item>
+      <title>Smart Digital Twins for Structural Composite Materials Manufacturing</title>
+      <link>https://bobetocalo.github.io/projects/current_projects/imdea/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/projects/current_projects/imdea/</guid>
+      <description>The development of a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations.</description>
+    </item>
   </channel>
 </rss>
