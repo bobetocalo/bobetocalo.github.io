@@ -6,20 +6,83 @@
     <description>Recent content in Tags on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 04 Jan 2024 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>CNNs</title>
-      <link>https://bobetocalo.github.io/tags/cnns/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
+      <title>Efficiency</title>
+      <link>https://bobetocalo.github.io/tags/efficiency/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/efficiency/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Heatmaps</title>
+      <link>https://bobetocalo.github.io/tags/heatmaps/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/heatmaps/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tokens</title>
+      <link>https://bobetocalo.github.io/tags/tokens/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/tokens/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Transformers</title>
+      <link>https://bobetocalo.github.io/tags/transformers/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/transformers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GANs</title>
+      <link>https://bobetocalo.github.io/tags/gans/</link>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/gans/</guid>
       <description></description>
     </item>
     <item>
       <title>Head-Pose</title>
       <link>https://bobetocalo.github.io/tags/head-pose/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Synthetic</title>
+      <link>https://bobetocalo.github.io/tags/synthetic/</link>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/synthetic/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CNNs</title>
+      <link>https://bobetocalo.github.io/tags/cnns/</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fakes</title>
+      <link>https://bobetocalo.github.io/tags/fakes/</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/fakes/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Landmarks</title>
+      <link>https://bobetocalo.github.io/tags/landmarks/</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/landmarks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-Task</title>
+      <link>https://bobetocalo.github.io/tags/multi-task/</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/multi-task/</guid>
       <description></description>
     </item>
     <item>
@@ -41,20 +104,6 @@
       <link>https://bobetocalo.github.io/tags/alignment/</link>
       <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/alignment/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Multi-Task</title>
-      <link>https://bobetocalo.github.io/tags/multi-task/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/multi-task/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Heatmaps</title>
-      <link>https://bobetocalo.github.io/tags/heatmaps/</link>
-      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/heatmaps/</guid>
       <description></description>
     </item>
     <item>

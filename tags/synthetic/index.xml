@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Synthetic on Roberto Valle</title>
+    <link>https://bobetocalo.github.io/tags/synthetic/</link>
+    <description>Recent content in Synthetic on Roberto Valle</description>
+    <generator>Hugo -- 0.148.1</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bobetocalo.github.io/tags/synthetic/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reducing Head Pose Estimation Data Set Bias With Synthetic Data</title>
+      <link>https://bobetocalo.github.io/publications/access25/</link>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/access25/</guid>
+      <description>In this paper we report the existence of data set biases in the most widely used head pose estimation benchmarks, which lead to an optimistic estimation of model performance in real-world scenarios.</description>
+    </item>
+  </channel>
+</rss>

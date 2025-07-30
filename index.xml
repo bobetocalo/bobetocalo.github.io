@@ -6,14 +6,42 @@
     <description>Recent content on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pose-guided token selection for the recognition of activities of daily living</title>
+      <link>https://bobetocalo.github.io/publications/imavis25/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/imavis25/</guid>
+      <description>In this paper we propose an improved token selection method that integrates semantic information from the ADL recognition task with that of human motion.</description>
+    </item>
     <item>
       <title>Location</title>
       <link>https://bobetocalo.github.io/location/</link>
       <pubDate>Mon, 21 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/location/</guid>
       <description>The mailing and office addresses of Professor Roberto Valle at the Department of Artificial Intelligence.</description>
+    </item>
+    <item>
+      <title>Reducing Head Pose Estimation Data Set Bias With Synthetic Data</title>
+      <link>https://bobetocalo.github.io/publications/access25/</link>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/access25/</guid>
+      <description>In this paper we report the existence of data set biases in the most widely used head pose estimation benchmarks, which lead to an optimistic estimation of model performance in real-world scenarios.</description>
+    </item>
+    <item>
+      <title>Spatiotemporal Face Alignment for Generalizable Deepfake Detection</title>
+      <link>https://bobetocalo.github.io/publications/fg25/</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/fg25/</guid>
+      <description>In this paper we propose a multi-task network which leverages spatiotemporal features extracted from video inputs to provide more robust predictions compared to image-only models.</description>
+    </item>
+    <item>
+      <title>Efficiency Evaluation of Mobile Vision Transformers</title>
+      <link>https://bobetocalo.github.io/publications/icits24/</link>
+      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/icits24/</guid>
+      <description>In this paper we evaluate the efficiency of the most popular mobile vision transformer models in terms of latency and accuracy on ImageNet-1k.</description>
     </item>
     <item>
       <title>On the representation and methodology for wide and short range head pose estimation</title>
