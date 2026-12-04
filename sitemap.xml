@@ -2,29 +2,65 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://bobetocalo.github.io/tags/efficiency/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <loc>https://bobetocalo.github.io/tags/efficient-inference/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://bobetocalo.github.io/tags/heatmaps/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://bobetocalo.github.io/publications/imavis25/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <loc>https://bobetocalo.github.io/tags/efficient-training/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/publications/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/sparse-convolutions/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/publications/eccv26/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/temporal-action-detection/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/token-selection/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/vision-transformers/</loc>
+    <lastmod>2026-09-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/confounding-factors/</loc>
+    <lastmod>2026-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/publications/cvprw26/</loc>
+    <lastmod>2026-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/demographic-bias/</loc>
+    <lastmod>2026-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/facial-expression-recognition/</loc>
+    <lastmod>2026-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/fairness/</loc>
+    <lastmod>2026-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/efficiency/</loc>
+    <lastmod>2025-08-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/heatmaps/</loc>
+    <lastmod>2025-08-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/publications/imavis25/</loc>
+    <lastmod>2025-08-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/tokens/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/transformers/</loc>
-    <lastmod>2025-07-26T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/location/</loc>
     <lastmod>2025-07-21T00:00:00+00:00</lastmod>
@@ -101,7 +137,7 @@
     <loc>https://bobetocalo.github.io/publications/amdo16/</loc>
     <lastmod>2016-07-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://bobetocalo.github.io/projects/current_projects/arckpadel/</loc>
+    <loc>https://bobetocalo.github.io/projects/past_projects/arckpadel/</loc>
   </url><url>
     <loc>https://bobetocalo.github.io/teaching/past_courses/aprendizaje_automatico/</loc>
   </url><url>

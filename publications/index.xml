@@ -6,12 +6,26 @@
     <description>Recent content in Publications on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/publications/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SV-TAD: Native Sparse Convs for Efficient Temporal Action Detection</title>
+      <link>https://bobetocalo.github.io/publications/eccv26/</link>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/eccv26/</guid>
+      <description>In this paper we introduce native sparse 2D convolutions to enable efficient token-pruned Vision Transformer adapters for temporal action detection.</description>
+    </item>
+    <item>
+      <title>Deconfounding Demographic Bias Estimation in Facial Expression Recognition</title>
+      <link>https://bobetocalo.github.io/publications/cvprw26/</link>
+      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/cvprw26/</guid>
+      <description>In this paper we analyze the impact of prominent visual confounders such as head pose and illumination on the estimation of gender bias.</description>
+    </item>
     <item>
       <title>Pose-guided token selection for the recognition of activities of daily living</title>
       <link>https://bobetocalo.github.io/publications/imavis25/</link>
-      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/imavis25/</guid>
       <description>In this paper we propose an improved token selection method that integrates semantic information from the ADL recognition task with that of human motion.</description>
     </item>
