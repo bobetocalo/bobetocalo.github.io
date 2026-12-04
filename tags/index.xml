@@ -6,104 +6,111 @@
     <description>Recent content in Tags on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Efficient Inference</title>
-      <link>https://bobetocalo.github.io/tags/efficient-inference/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/efficient-inference/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Efficient Training</title>
-      <link>https://bobetocalo.github.io/tags/efficient-training/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/efficient-training/</guid>
+      <title>Efficiency</title>
+      <link>https://bobetocalo.github.io/tags/efficiency/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/efficiency/</guid>
       <description></description>
     </item>
     <item>
       <title>Sparse Convolutions</title>
       <link>https://bobetocalo.github.io/tags/sparse-convolutions/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/sparse-convolutions/</guid>
       <description></description>
     </item>
     <item>
       <title>Temporal Action Detection</title>
       <link>https://bobetocalo.github.io/tags/temporal-action-detection/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/temporal-action-detection/</guid>
       <description></description>
     </item>
     <item>
       <title>Token Selection</title>
       <link>https://bobetocalo.github.io/tags/token-selection/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/token-selection/</guid>
       <description></description>
     </item>
     <item>
-      <title>Vision Transformers</title>
-      <link>https://bobetocalo.github.io/tags/vision-transformers/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/vision-transformers/</guid>
+      <title>Transformers</title>
+      <link>https://bobetocalo.github.io/tags/transformers/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/transformers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CNNs</title>
+      <link>https://bobetocalo.github.io/tags/cnns/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
       <description></description>
     </item>
     <item>
       <title>Confounding Factors</title>
       <link>https://bobetocalo.github.io/tags/confounding-factors/</link>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/confounding-factors/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Demographic Bias</title>
-      <link>https://bobetocalo.github.io/tags/demographic-bias/</link>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/demographic-bias/</guid>
       <description></description>
     </item>
     <item>
       <title>Facial Expression Recognition</title>
       <link>https://bobetocalo.github.io/tags/facial-expression-recognition/</link>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/facial-expression-recognition/</guid>
       <description></description>
     </item>
     <item>
       <title>Fairness</title>
       <link>https://bobetocalo.github.io/tags/fairness/</link>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/fairness/</guid>
       <description></description>
     </item>
     <item>
-      <title>Efficiency</title>
-      <link>https://bobetocalo.github.io/tags/efficiency/</link>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/efficiency/</guid>
+      <title>Head-Pose</title>
+      <link>https://bobetocalo.github.io/tags/head-pose/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
       <description></description>
     </item>
     <item>
       <title>Heatmaps</title>
       <link>https://bobetocalo.github.io/tags/heatmaps/</link>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/heatmaps/</guid>
       <description></description>
     </item>
     <item>
       <title>Tokens</title>
       <link>https://bobetocalo.github.io/tags/tokens/</link>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/tokens/</guid>
       <description></description>
     </item>
     <item>
-      <title>Transformers</title>
-      <link>https://bobetocalo.github.io/tags/transformers/</link>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/transformers/</guid>
+      <title>Fakes</title>
+      <link>https://bobetocalo.github.io/tags/fakes/</link>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/fakes/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Landmarks</title>
+      <link>https://bobetocalo.github.io/tags/landmarks/</link>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/landmarks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-Task</title>
+      <link>https://bobetocalo.github.io/tags/multi-task/</link>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/multi-task/</guid>
       <description></description>
     </item>
     <item>
@@ -114,13 +121,6 @@
       <description></description>
     </item>
     <item>
-      <title>Head-Pose</title>
-      <link>https://bobetocalo.github.io/tags/head-pose/</link>
-      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Synthetic</title>
       <link>https://bobetocalo.github.io/tags/synthetic/</link>
       <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
@@ -128,72 +128,44 @@
       <description></description>
     </item>
     <item>
-      <title>CNNs</title>
-      <link>https://bobetocalo.github.io/tags/cnns/</link>
-      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/cnns/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Fakes</title>
-      <link>https://bobetocalo.github.io/tags/fakes/</link>
-      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/fakes/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Landmarks</title>
-      <link>https://bobetocalo.github.io/tags/landmarks/</link>
-      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/landmarks/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Multi-Task</title>
-      <link>https://bobetocalo.github.io/tags/multi-task/</link>
-      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/multi-task/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Loss</title>
       <link>https://bobetocalo.github.io/tags/loss/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/loss/</guid>
       <description></description>
     </item>
     <item>
       <title>Wide-Range</title>
       <link>https://bobetocalo.github.io/tags/wide-range/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/wide-range/</guid>
       <description></description>
     </item>
     <item>
       <title>Alignment</title>
       <link>https://bobetocalo.github.io/tags/alignment/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/alignment/</guid>
       <description></description>
     </item>
     <item>
       <title>Coarse-to-Fine</title>
       <link>https://bobetocalo.github.io/tags/coarse-to-fine/</link>
-      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/coarse-to-fine/</guid>
       <description></description>
     </item>
     <item>
       <title>ERTs</title>
       <link>https://bobetocalo.github.io/tags/erts/</link>
-      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/erts/</guid>
       <description></description>
     </item>
     <item>
       <title>Real-Time</title>
       <link>https://bobetocalo.github.io/tags/real-time/</link>
-      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/real-time/</guid>
       <description></description>
     </item>

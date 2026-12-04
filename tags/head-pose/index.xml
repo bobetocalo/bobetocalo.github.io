@@ -6,8 +6,15 @@
     <description>Recent content in Head-Pose on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/head-pose/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deconfounding Demographic Bias Estimation in Facial Expression Recognition</title>
+      <link>https://bobetocalo.github.io/publications/cvprw26/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/cvprw26/</guid>
+      <description>In this paper we analyze the impact of prominent visual confounders such as head pose and illumination on the estimation of gender bias.</description>
+    </item>
     <item>
       <title>Reducing Head Pose Estimation Data Set Bias With Synthetic Data</title>
       <link>https://bobetocalo.github.io/publications/access25/</link>
@@ -18,28 +25,28 @@
     <item>
       <title>On the representation and methodology for wide and short range head pose estimation</title>
       <link>https://bobetocalo.github.io/publications/pr24/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/pr24/</guid>
       <description>In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.</description>
     </item>
     <item>
       <title>Multi-task head pose estimation in-the-wild</title>
       <link>https://bobetocalo.github.io/publications/pami20/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/pami20/</guid>
       <description>We show that the combination of head pose estimation and landmark-based face alignment significantly improve the performance of the former task.</description>
     </item>
     <item>
       <title>Benchmarking Head Pose Estimation In-the-Wild</title>
       <link>https://bobetocalo.github.io/publications/ciarp17/</link>
-      <pubDate>Sat, 25 Feb 2017 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/ciarp17/</guid>
       <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
     </item>
     <item>
       <title>Head-Pose Estimation In-the-Wild Using a Random Forest</title>
       <link>https://bobetocalo.github.io/publications/amdo16/</link>
-      <pubDate>Sun, 24 Jul 2016 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jul 2016 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/amdo16/</guid>
       <description>In this paper we present a real-time algorithm that estimates the head-pose from unrestricted 2D gray-scale images.</description>
     </item>

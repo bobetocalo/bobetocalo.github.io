@@ -6,12 +6,12 @@
     <description>Recent content in Wide-Range on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 04 Jan 2024 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/wide-range/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>On the representation and methodology for wide and short range head pose estimation</title>
       <link>https://bobetocalo.github.io/publications/pr24/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/pr24/</guid>
       <description>In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.</description>
     </item>

@@ -6,19 +6,19 @@
     <description>Recent content in Coarse-to-Fine on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 03 Jun 2019 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Oct 2019 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/coarse-to-fine/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Face Alignment using a 3D Deeply-initialized Ensemble of Regression Trees</title>
       <link>https://bobetocalo.github.io/publications/cviu19/</link>
-      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/cviu19/</guid>
       <description>In this paper we present a robust and efficient face alignment algorithm based on a coarse-to-fine cascade of ensembles of regression trees.</description>
     </item>
     <item>
       <title>A Deeply-initialized Coarse-to-fine Ensemble of Regression Trees for Face Alignment</title>
       <link>https://bobetocalo.github.io/publications/eccv18/</link>
-      <pubDate>Sat, 25 Aug 2018 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 01 Sep 2018 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/eccv18/</guid>
       <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
     </item>

@@ -6,28 +6,35 @@
     <description>Recent content in Publications on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/publications/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>SV-TAD: Native Sparse Convs for Efficient Temporal Action Detection</title>
       <link>https://bobetocalo.github.io/publications/eccv26/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/eccv26/</guid>
       <description>In this paper we introduce native sparse 2D convolutions to enable efficient token-pruned Vision Transformer adapters for temporal action detection.</description>
     </item>
     <item>
       <title>Deconfounding Demographic Bias Estimation in Facial Expression Recognition</title>
       <link>https://bobetocalo.github.io/publications/cvprw26/</link>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/cvprw26/</guid>
       <description>In this paper we analyze the impact of prominent visual confounders such as head pose and illumination on the estimation of gender bias.</description>
     </item>
     <item>
       <title>Pose-guided token selection for the recognition of activities of daily living</title>
       <link>https://bobetocalo.github.io/publications/imavis25/</link>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/imavis25/</guid>
       <description>In this paper we propose an improved token selection method that integrates semantic information from the ADL recognition task with that of human motion.</description>
+    </item>
+    <item>
+      <title>Spatiotemporal Face Alignment for Generalizable Deepfake Detection</title>
+      <link>https://bobetocalo.github.io/publications/fg25/</link>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/fg25/</guid>
+      <description>In this paper we propose a multi-task network which leverages spatiotemporal features extracted from video inputs to provide more robust predictions compared to image-only models.</description>
     </item>
     <item>
       <title>Reducing Head Pose Estimation Data Set Bias With Synthetic Data</title>
@@ -37,72 +44,65 @@
       <description>In this paper we report the existence of data set biases in the most widely used head pose estimation benchmarks, which lead to an optimistic estimation of model performance in real-world scenarios.</description>
     </item>
     <item>
-      <title>Spatiotemporal Face Alignment for Generalizable Deepfake Detection</title>
-      <link>https://bobetocalo.github.io/publications/fg25/</link>
-      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/publications/fg25/</guid>
-      <description>In this paper we propose a multi-task network which leverages spatiotemporal features extracted from video inputs to provide more robust predictions compared to image-only models.</description>
-    </item>
-    <item>
       <title>Efficiency Evaluation of Mobile Vision Transformers</title>
       <link>https://bobetocalo.github.io/publications/icits24/</link>
-      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/icits24/</guid>
       <description>In this paper we evaluate the efficiency of the most popular mobile vision transformer models in terms of latency and accuracy on ImageNet-1k.</description>
     </item>
     <item>
       <title>On the representation and methodology for wide and short range head pose estimation</title>
       <link>https://bobetocalo.github.io/publications/pr24/</link>
-      <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/pr24/</guid>
       <description>In this paper we analyze the methodology for short- and wide-range HPE and discuss which representations and metrics are adequate for each case.</description>
     </item>
     <item>
       <title>Multi-task head pose estimation in-the-wild</title>
       <link>https://bobetocalo.github.io/publications/pami20/</link>
-      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/pami20/</guid>
       <description>We show that the combination of head pose estimation and landmark-based face alignment significantly improve the performance of the former task.</description>
     </item>
     <item>
       <title>Cascade of encoder-decoder CNNs with learned coordinates regressor for robust facial landmarks detection</title>
       <link>https://bobetocalo.github.io/publications/prl19/</link>
-      <pubDate>Mon, 14 Oct 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/prl19/</guid>
       <description>In this paper we investigate the use of a cascade of Neural Net regressors to increase the accuracy of the estimated facial landmarks.</description>
     </item>
     <item>
       <title>Face Alignment using a 3D Deeply-initialized Ensemble of Regression Trees</title>
       <link>https://bobetocalo.github.io/publications/cviu19/</link>
-      <pubDate>Mon, 03 Jun 2019 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/cviu19/</guid>
       <description>In this paper we present a robust and efficient face alignment algorithm based on a coarse-to-fine cascade of ensembles of regression trees.</description>
     </item>
     <item>
       <title>Facial Landmarks Detection using a Cascade of Recombinator Networks</title>
       <link>https://bobetocalo.github.io/publications/ciarp18/</link>
-      <pubDate>Thu, 04 Oct 2018 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 01 Nov 2018 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/ciarp18/</guid>
       <description>In this paper we investigate the use of a cascade of CNN regressors to make the set of estimated landmarks lie closer to a valid face shape.</description>
     </item>
     <item>
       <title>A Deeply-initialized Coarse-to-fine Ensemble of Regression Trees for Face Alignment</title>
       <link>https://bobetocalo.github.io/publications/eccv18/</link>
-      <pubDate>Sat, 25 Aug 2018 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 01 Sep 2018 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/eccv18/</guid>
       <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
     </item>
     <item>
       <title>Benchmarking Head Pose Estimation In-the-Wild</title>
       <link>https://bobetocalo.github.io/publications/ciarp17/</link>
-      <pubDate>Sat, 25 Feb 2017 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/ciarp17/</guid>
       <description>In this paper we present a real-time facial landmark regression method based on a coarse-to-fine Ensemble of Regression Trees (ERT).</description>
     </item>
     <item>
       <title>Head-Pose Estimation In-the-Wild Using a Random Forest</title>
       <link>https://bobetocalo.github.io/publications/amdo16/</link>
-      <pubDate>Sun, 24 Jul 2016 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jul 2016 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/publications/amdo16/</guid>
       <description>In this paper we present a real-time algorithm that estimates the head-pose from unrestricted 2D gray-scale images.</description>
     </item>
