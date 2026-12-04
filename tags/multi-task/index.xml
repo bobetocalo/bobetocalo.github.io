@@ -6,8 +6,15 @@
     <description>Recent content in Multi-Task on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 01 May 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 01 Feb 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/multi-task/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PO-GUISE&#43;: Pose and object guided transformer token selection for efficient driver action recognition</title>
+      <link>https://bobetocalo.github.io/publications/its26/</link>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/its26/</guid>
+      <description>In this paper we propose an efficient multi-task video transformer that reduces the computational cost of distracted driving detection through pose- and object interaction-guided token selection.</description>
+    </item>
     <item>
       <title>Spatiotemporal Face Alignment for Generalizable Deepfake Detection</title>
       <link>https://bobetocalo.github.io/publications/fg25/</link>

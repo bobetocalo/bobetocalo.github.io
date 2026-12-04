@@ -23,6 +23,13 @@
       <description>In this paper we analyze the impact of prominent visual confounders such as head pose and illumination on the estimation of gender bias.</description>
     </item>
     <item>
+      <title>PO-GUISE&#43;: Pose and object guided transformer token selection for efficient driver action recognition</title>
+      <link>https://bobetocalo.github.io/publications/its26/</link>
+      <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/its26/</guid>
+      <description>In this paper we propose an efficient multi-task video transformer that reduces the computational cost of distracted driving detection through pose- and object interaction-guided token selection.</description>
+    </item>
+    <item>
       <title>Location</title>
       <link>https://bobetocalo.github.io/location/</link>
       <pubDate>Mon, 21 Jul 2025 00:00:00 +0000</pubDate>
