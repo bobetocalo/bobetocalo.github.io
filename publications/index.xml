@@ -16,6 +16,13 @@
       <description>In this paper we introduce native sparse 2D convolutions to enable efficient token-pruned Vision Transformer adapters for temporal action detection.</description>
     </item>
     <item>
+      <title>Auditing Demographic Bias in Facial Landmark Detection for Fair Human-Robot Interaction</title>
+      <link>https://bobetocalo.github.io/publications/roman26/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/roman26/</guid>
+      <description>In this paper we conduct a systematic audit of demographic bias in facial landmark detection, analyzing the age, gender, and race biases.</description>
+    </item>
+    <item>
       <title>Deconfounding Demographic Bias Estimation in Facial Expression Recognition</title>
       <link>https://bobetocalo.github.io/publications/cvprw26/</link>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>

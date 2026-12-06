@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
 <title>Smart Digital Twins for Structural Composite Materials Manufacturing | Roberto Valle</title>
-<meta name="keywords" content="Moulding, Resin, CNNs">
+<meta name="keywords" content="Liquid Composite Moulding, Surrogate Model, CNNs">
 <meta name="description" content="The development of a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations.">
 <meta name="author" content="Sofía Fernández,&thinsp;Roberto Valle,&thinsp;Luis Baumela,&thinsp;Carlos González">
 <link rel="canonical" href="https://bobetocalo.github.io/projects/current_projects/imdea/">
@@ -33,8 +33,8 @@
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="projects">
-    <meta property="article:tag" content="Moulding">
-    <meta property="article:tag" content="Resin">
+    <meta property="article:tag" content="Liquid Composite Moulding">
+    <meta property="article:tag" content="Surrogate Model">
     <meta property="article:tag" content="CNNs">
     <meta property="og:image" content="https://bobetocalo.github.io/projects/current_projects/imdea/img/imdea.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -77,10 +77,10 @@
   "name": "Smart Digital Twins for Structural Composite Materials Manufacturing",
   "description": "The development of a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations.",
   "keywords": [
-    "Moulding", "Resin", "CNNs"
+    "Liquid Composite Moulding", "Surrogate Model", "CNNs"
   ],
-  "articleBody": "Overview Resin Transfer Moulding (RTM) is a cost-competitive manufacturing process for carbon fibre-reinforced polymer (CFRP) composites, used for structural applications that require lightweight design because of their enhanced properties. However, internal cavities and porosities appear at the injection stage due to poor fibre impregnation, leading to part rejection and unit cost increase. In order to make the manufacturing process insensitive to processing distortions, Digital Twins are employed towards Smart Manufacturing, being surrogate modelling one of the key enabling technologies, as it accelerates the RTM virtual simulation and reduces its computational costs.\nIn this work, a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations and address a more realistic variety of cases encountered in the industry, such as different mould geometries (flat and three-dimensional), meshes (regular and irregular), boundary conditions (injection and venting port location) and permeability dissimilarities on the fibre preforms (multiple localized rectangular permeability dissimilarities and gaussian random permeability fields). Trained on a generated synthetic dataset, it predicts resin flow front and pressure scalar field for several instants of time during injection, given as input information a permeability map, a pressure build-up factor and simulation time, accelerating simulations on a 96% – 99%, from minutes to seconds.\n",
-  "wordCount" : "207",
+  "articleBody": "Overview Resin Transfer Moulding (RTM) is a cost-competitive manufacturing process for carbon fibre-reinforced polymer (CFRP) composites, used for structural applications that require lightweight design because of their enhanced properties. However, internal cavities and porosities appear at the injection stage due to poor fibre impregnation, leading to part rejection and unit cost increase. In order to make the manufacturing process insensitive to processing distortions, Digital Twins are employed towards Smart Manufacturing, being surrogate modelling one of the key enabling technologies, as it accelerates the RTM virtual simulation and reduces its computational costs.\nIn this work, a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations and address a more realistic variety of cases encountered in the industry, such as different mould geometries (flat and three-dimensional), meshes (regular and irregular), boundary conditions (injection and venting port location) and permeability dissimilarities on the fibre preforms (multiple localized rectangular permeability dissimilarities and gaussian random permeability fields). Trained on a generated synthetic dataset, it predicts resin flow front and pressure scalar field for several instants of time during injection, given as input information a permeability map, a pressure build-up factor and simulation time, accelerating simulations on a 96% – 99%, from minutes to seconds.\nCitation Sofía Fernández-León and Davide Mocerino and Roberto Valle and Luis Baumela and Carlos González. A deep surrogate model for filling simulations in liquid composite moulding on unstructured 3D grids. Composites Part A: Applied Science and Manufacturing 204: 109644 (2026)\n@inproceedings{FernandezLeon26, author = {Sof{\\'{i}}a Fern{\\'{a}}ndez-Le{\\'{o}}n and Davide Mocerino and Roberto Valle and Luis Baumela and Carlos Gonz{\\'{a}}lez}, title = {A deep surrogate model for filling simulations in liquid composite moulding on unstructured 3D grids}, booktitle = {Composites Part A: Applied Science and Manufacturing}, volume = {204}, pages = {109644}, year = {2026}, url = {https://doi.org/10.1016/j.compositesa.2026.109644} } ",
+  "wordCount" : "303",
   "inLanguage": "en",
   "image":"https://bobetocalo.github.io/projects/current_projects/imdea/img/imdea.png","datePublished": "0001-01-01T00:00:00Z",
   "dateModified": "0001-01-01T00:00:00Z",
@@ -240,6 +240,7 @@
         <div class="inner"><nav id="TableOfContents">
   <ul>
     <li><a href="#overview">Overview</a></li>
+    <li><a href="#citation">Citation</a></li>
   </ul>
 </nav>
         </div>
@@ -249,14 +250,25 @@
   <div class="post-content"><h2 id="overview">Overview<a hidden class="anchor" aria-hidden="true" href="#overview">#</a></h2>
 <p>Resin Transfer Moulding (RTM) is a cost-competitive manufacturing process for carbon fibre-reinforced polymer (CFRP) composites, used for structural applications that require lightweight design because of their enhanced properties. However, internal cavities and porosities appear at the injection stage due to poor fibre impregnation, leading to part rejection and unit cost increase. In order to make the manufacturing process insensitive to processing distortions, Digital Twins are employed towards Smart Manufacturing, being surrogate modelling one of the key enabling technologies, as it accelerates the RTM virtual simulation and reduces its computational costs.</p>
 <p>In this work, a surrogate model based on a densely connected deep encoder-decoder is employed to overcome current surrogate models limitations and address a more realistic variety of cases encountered in the industry, such as different mould geometries (flat and three-dimensional), meshes (regular and irregular), boundary conditions (injection and venting port location) and permeability dissimilarities on the fibre preforms (multiple localized rectangular permeability dissimilarities and gaussian random permeability fields). Trained on a generated synthetic dataset, it predicts resin flow front and pressure scalar field for several instants of time during injection, given as input information a permeability map, a pressure build-up factor and simulation time, accelerating simulations on a 96% – 99%, from minutes to seconds.</p>
-
+<h2 id="citation">Citation<a hidden class="anchor" aria-hidden="true" href="#citation">#</a></h2>
+<p>Sofía Fernández-León and Davide Mocerino and Roberto Valle and Luis Baumela and Carlos González. <strong>A deep surrogate model for filling simulations in liquid composite moulding on unstructured 3D grids</strong>. <em>Composites Part A: Applied Science and Manufacturing</em> 204: 109644 (2026)</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-BibTeX" data-lang="BibTeX"><span style="display:flex;"><span><span style="color:#1f2328">@inproceedings</span><span style="color:#1f2328">{</span><span style="color:#900;font-weight:bold">FernandezLeon26</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">author</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{Sof{\&#39;{i}}a Fern{\&#39;{a}}ndez-Le{\&#39;{o}}n and Davide Mocerino and Roberto Valle and Luis Baumela and Carlos Gonz{\&#39;{a}}lez}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">title</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{A deep surrogate model for filling simulations in liquid composite moulding on unstructured 3D grids}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">booktitle</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{Composites Part A: Applied Science and Manufacturing}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">volume</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{204}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">pages</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{109644}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">year</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{2026}</span><span style="color:#1f2328">,</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">url</span> <span style="color:#1f2328">=</span> <span style="color:#0a3069">{https://doi.org/10.1016/j.compositesa.2026.109644}</span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">}</span>
+</span></span></code></pre></div>
 
   </div>
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="https://bobetocalo.github.io/tags/moulding/">Moulding</a></li>
-      <li><a href="https://bobetocalo.github.io/tags/resin/">Resin</a></li>
+      <li><a href="https://bobetocalo.github.io/tags/liquid-composite-moulding/">Liquid Composite Moulding</a></li>
+      <li><a href="https://bobetocalo.github.io/tags/surrogate-model/">Surrogate Model</a></li>
       <li><a href="https://bobetocalo.github.io/tags/cnns/">CNNs</a></li>
     </ul>
   </footer>

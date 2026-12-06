@@ -6,8 +6,15 @@
     <description>Recent content in Alignment on Roberto Valle</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 01 Aug 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://bobetocalo.github.io/tags/alignment/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Auditing Demographic Bias in Facial Landmark Detection for Fair Human-Robot Interaction</title>
+      <link>https://bobetocalo.github.io/publications/roman26/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/publications/roman26/</guid>
+      <description>In this paper we conduct a systematic audit of demographic bias in facial landmark detection, analyzing the age, gender, and race biases.</description>
+    </item>
     <item>
       <title>Multi-task head pose estimation in-the-wild</title>
       <link>https://bobetocalo.github.io/publications/pami20/</link>

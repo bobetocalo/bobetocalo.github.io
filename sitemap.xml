@@ -29,22 +29,28 @@
     <loc>https://bobetocalo.github.io/tags/transformers/</loc>
     <lastmod>2026-09-01T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://bobetocalo.github.io/tags/alignment/</loc>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/publications/roman26/</loc>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://bobetocalo.github.io/tags/cnns/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/confounding-factors/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/fairness/</loc>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/head-pose/</loc>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/publications/cvprw26/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/facial-expression-recognition/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://bobetocalo.github.io/tags/fairness/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://bobetocalo.github.io/tags/head-pose/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/heatmaps/</loc>
@@ -94,9 +100,6 @@
   </url><url>
     <loc>https://bobetocalo.github.io/tags/wide-range/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://bobetocalo.github.io/tags/alignment/</loc>
-    <lastmod>2020-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://bobetocalo.github.io/publications/pami20/</loc>
     <lastmod>2020-12-01T00:00:00+00:00</lastmod>
@@ -160,9 +163,9 @@
   </url><url>
     <loc>https://bobetocalo.github.io/tags/keras/</loc>
   </url><url>
-    <loc>https://bobetocalo.github.io/tags/matching/</loc>
+    <loc>https://bobetocalo.github.io/tags/liquid-composite-moulding/</loc>
   </url><url>
-    <loc>https://bobetocalo.github.io/tags/moulding/</loc>
+    <loc>https://bobetocalo.github.io/tags/matching/</loc>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/numpy/</loc>
   </url><url>
@@ -184,8 +187,6 @@
   </url><url>
     <loc>https://bobetocalo.github.io/teaching/current_courses/rec_formas/</loc>
   </url><url>
-    <loc>https://bobetocalo.github.io/tags/resin/</loc>
-  </url><url>
     <loc>https://bobetocalo.github.io/teaching/current_courses/robotica/</loc>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/scikit-learn/</loc>
@@ -195,6 +196,8 @@
     <loc>https://bobetocalo.github.io/teaching/current_courses/sistemas_inteligentes/</loc>
   </url><url>
     <loc>https://bobetocalo.github.io/projects/current_projects/imdea/</loc>
+  </url><url>
+    <loc>https://bobetocalo.github.io/tags/surrogate-model/</loc>
   </url><url>
     <loc>https://bobetocalo.github.io/tags/svms/</loc>
   </url><url>

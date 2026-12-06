@@ -44,17 +44,38 @@
       <description></description>
     </item>
     <item>
+      <title>Alignment</title>
+      <link>https://bobetocalo.github.io/tags/alignment/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/alignment/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>CNNs</title>
       <link>https://bobetocalo.github.io/tags/cnns/</link>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/cnns/</guid>
       <description></description>
     </item>
     <item>
       <title>Confounding Factors</title>
       <link>https://bobetocalo.github.io/tags/confounding-factors/</link>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/confounding-factors/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fairness</title>
+      <link>https://bobetocalo.github.io/tags/fairness/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/fairness/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Head-Pose</title>
+      <link>https://bobetocalo.github.io/tags/head-pose/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
       <description></description>
     </item>
     <item>
@@ -62,20 +83,6 @@
       <link>https://bobetocalo.github.io/tags/facial-expression-recognition/</link>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/facial-expression-recognition/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Fairness</title>
-      <link>https://bobetocalo.github.io/tags/fairness/</link>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/fairness/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Head-Pose</title>
-      <link>https://bobetocalo.github.io/tags/head-pose/</link>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/head-pose/</guid>
       <description></description>
     </item>
     <item>
@@ -142,13 +149,6 @@
       <description></description>
     </item>
     <item>
-      <title>Alignment</title>
-      <link>https://bobetocalo.github.io/tags/alignment/</link>
-      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/alignment/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Coarse-to-Fine</title>
       <link>https://bobetocalo.github.io/tags/coarse-to-fine/</link>
       <pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate>
@@ -212,17 +212,17 @@
       <description></description>
     </item>
     <item>
+      <title>Liquid Composite Moulding</title>
+      <link>https://bobetocalo.github.io/tags/liquid-composite-moulding/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/liquid-composite-moulding/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Matching</title>
       <link>https://bobetocalo.github.io/tags/matching/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/matching/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Moulding</title>
-      <link>https://bobetocalo.github.io/tags/moulding/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/moulding/</guid>
       <description></description>
     </item>
     <item>
@@ -261,17 +261,17 @@
       <description></description>
     </item>
     <item>
-      <title>Resin</title>
-      <link>https://bobetocalo.github.io/tags/resin/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://bobetocalo.github.io/tags/resin/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Scikit-Learn</title>
       <link>https://bobetocalo.github.io/tags/scikit-learn/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://bobetocalo.github.io/tags/scikit-learn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Surrogate Model</title>
+      <link>https://bobetocalo.github.io/tags/surrogate-model/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://bobetocalo.github.io/tags/surrogate-model/</guid>
       <description></description>
     </item>
     <item>
